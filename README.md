@@ -3,13 +3,13 @@
 A matching decompilation of **Germs: Nerawareta Machi** (PlayStation, KAJ, 1999), retail release SLPS-02107.
 
 <p>
-<img src="docs/img/game/movie-canyon.png" width="24%" alt="A frame of the unused movie on the disc: a silver craft flying low into a canyon under a blue sky">
+<img src="docs/img/game/old-man-house-unused-version.png" width="24%" alt="Inside the old man's house in its unused version: an empty wooden hall with a table on the left and a passage ahead">
 <img src="docs/img/game/cast-card-naomi-male.png" width="24%" alt="A lingering-thoughts card no person opens: Naomi's profile, with the sex given as male">
 <img src="docs/img/game/hit-roll-hit.png" width="24%" alt="Mine level 1 with the MP5K: the word HIT beside the target mark as a mutant is thrown back">
 <img src="docs/img/game/fujita-gift-pistol.png" width="24%" alt="Fujita at his table handing over the free self-defence pistol, the gift line at the bottom of the screen">
 </p>
 
-<sub>Left to right: [a frame of the unused movie](docs/discoveries.md#-the-movie-on-the-disc-is-a-silent-82-second-reel-the-game-can-never-play), [Naomi's card listing her sex as male](docs/discoveries.md#-the-main-characters-all-have-lingering-thoughts-cards-that-can-never-open), [a shot that rolls a hit](docs/discoveries.md#-every-shot-is-a-roll-against-the-hit-chance-and-range-cuts-both-chance-and-damage), [Fujita's free pistol](docs/discoveries.md#-the-gun-shop-has-three-fixed-lists-of-six-and-every-weapon-it-never-sells-has-one-giver).</sub>
+<sub>Left to right: [the old man's house in a version no door opens](docs/discoveries.md#-the-old-mans-house-has-a-third-version-that-no-door-opens), [Naomi's card listing her sex as male](docs/discoveries.md#-the-main-characters-all-have-lingering-thoughts-cards-that-can-never-open), [a shot that rolls a hit](docs/discoveries.md#-every-shot-is-a-roll-against-the-hit-chance-and-range-cuts-both-chance-and-damage), [Fujita's free pistol](docs/discoveries.md#-the-gun-shop-has-three-fixed-lists-of-six-and-every-weapon-it-never-sells-has-one-giver).</sub>
 
 <p>
 <img src="docs/img/game/burger-shop-changed-food.png" width="24%" alt="The burger shop under its usual menu, serving a changed burger that hurts the player">
@@ -77,7 +77,7 @@ The C, the names, the docs and the emulator checks were written by AI agents, mo
 
 ## Legal
 
-Fan project, not affiliated with KAJ or its successors. It ships no executable, no disc image or disc file, no audio and no dump of the game's text or images. The only game images it holds are illustrations: small emulator screenshots of the findings and three frames of the unused movie decoded from the disc. The spectrograms are pictures of sound recorded from the emulator, not game images. Building anything still needs your own original disc. A takedown request from the rights holder will be honored.
+Fan project, not affiliated with KAJ or its successors, or with Sony Interactive Entertainment. It ships no executable, no disc image or disc file, no audio and no dump of the game's text or images. The only game images it holds are illustrations: small emulator screenshots of the findings. The spectrograms are pictures of sound recorded from the emulator, not game images. Building anything still needs your own original disc. A takedown request from the rights holder will be honored.
 
 The project's own tools and the text of its documentation are under the MIT licence. The reconstructed C, the game's names, data and images, and Sony's SDK interfaces are not: [LICENSING.md](LICENSING.md) lists which files are covered and which are not.
 
@@ -85,4 +85,4 @@ The project's own tools and the text of its documentation are under the MIT lice
 
 The disc survey and the decompilation notes of the Germs English translation project (MIT) were read as leads; no code or name was taken from them.
 
-Built with splat, spimdisasm, maspsx, m2c, decomp-permuter, asm-differ, mipsmatch, objdiff, mkpsxiso, old-gcc and PCSX-Redux; Sony's library functions were identified with lab313ru's psx_psyq_signatures. `include/include_asm.h`, `macro.inc`, `labels.inc` and `gte_macros.inc` are splat's generated files (MIT, Copyright (c) 2021 Ethan Roseman; the full notice is in [include/LICENSE-splat.txt](include/LICENSE-splat.txt)).
+Built with splat, spimdisasm, maspsx, m2c, decomp-permuter, asm-differ, mipsmatch, objdiff, mkpsxiso, old-gcc and PCSX-Redux; Sony's library functions were identified with lab313ru's psx_psyq_signatures. `include/include_asm.h`, `macro.inc`, `labels.inc` and `gte_macros.inc` are splat's generated files (MIT, Copyright (c) 2021 Ethan Roseman; the full notice is in [include/LICENSE-splat.txt](include/LICENSE-splat.txt)); splat takes `gte_macros.inc` from rabbitizer (MIT, Copyright (c) 2022 Decompollaborate; [include/LICENSE-rabbitizer.txt](include/LICENSE-rabbitizer.txt)).
